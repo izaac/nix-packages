@@ -10,7 +10,6 @@ Personal Nix package collection.
 | `pd`               | linux, darwin                 | manual      |
 | `plex`             | linux (x64 + arm64)           | `update.sh` |
 | `sparrow`          | linux (x64 + arm64)           | planned     |
-| `antigravity-cli`  | linux, darwin                 | `update.sh` |
 | `opencode`         | linux, darwin (x64 + arm64)   | `update.sh` |
 | `brave-origin`     | linux                         | nix-update  |
 | `vcrunch`          | linux                         | manual      |

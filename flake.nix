@@ -50,7 +50,6 @@
     in
       linuxOnly
       // {
-        antigravity-cli = pkgs.callPackage ./pkgs/antigravity-cli {};
         proton-drive-cli = pkgs.callPackage ./pkgs/proton-drive-cli {};
         opencode = pkgs.callPackage ./pkgs/opencode {};
         pd = pkgs.callPackage ./pkgs/pd {};
@@ -77,7 +76,6 @@
     in
       linuxOnly
       // {
-        izaac-antigravity-cli = final.callPackage ./pkgs/antigravity-cli {};
         izaac-proton-drive-cli = final.callPackage ./pkgs/proton-drive-cli {};
         izaac-opencode = final.callPackage ./pkgs/opencode {};
         izaac-pd = final.callPackage ./pkgs/pd {};
