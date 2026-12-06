@@ -46,6 +46,7 @@
         opengigabyte = pkgs.linuxPackages_latest.callPackage ./pkgs/opengigabyte {};
         plex = pkgs.callPackage ./pkgs/plex {};
         sparrow = pkgs.callPackage ./pkgs/sparrow {};
+        davish = pkgs.callPackage ./pkgs/davish {};
       };
     in
       linuxOnly
@@ -72,6 +73,7 @@
         izaac-opengigabyte = final.linuxPackages_latest.callPackage ./pkgs/opengigabyte {};
         izaac-plex = final.callPackage ./pkgs/plex {};
         izaac-sparrow = final.callPackage ./pkgs/sparrow {};
+        izaac-davish = final.callPackage ./pkgs/davish {};
       };
     in
       linuxOnly
