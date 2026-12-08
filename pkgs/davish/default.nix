@@ -14,7 +14,7 @@
   glib-networking,
   gsettings-desktop-schemas,
 }: let
-  version = "1.15.4";
+  version = "1.16.0";
 in
   stdenv.mkDerivation {
     pname = "davish";
@@ -22,7 +22,7 @@ in
 
     src = fetchurl {
       url = "https://github.com/2hjaito/davish/releases/download/v${version}/Davish-v${version}-linux-amd64.tar.gz";
-      hash = "sha256-75wvudIDMMwzyAR0l6a1w3MV9hMhhMLPvg7ve9za4Lg=";
+      hash = "sha256-V/Z9Y3l0Y+9y29OEd20TcMNBcRkNhnQU5FwvgAEQuQQ=";
     };
 
     # Prebuilt Tauri binary; nothing to configure or compile.

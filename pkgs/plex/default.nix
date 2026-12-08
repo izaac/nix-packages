@@ -15,17 +15,17 @@
   plex,
   plexRaw,
 }: let
-  version = "1.43.5.11079-b3b13e506";
+  version = "1.43.6.11212-fa660d0cd";
 
   # Debian packages, matching the archives nixpkgs' plexRaw consumes.
   sources = {
     x86_64-linux = {
       url = "https://downloads.plex.tv/plex-media-server-new/${version}/debian/plexmediaserver_${version}_amd64.deb";
-      hash = "sha256-dOmnHJfgbW6SXMQ5gnkUH9g47p30RvkOdpYU+iyHogY=";
+      hash = "sha256-v/zGZdP500Gre0YRDyZnDFbRvN8oA2pw0ehMMx/h22U=";
     };
     aarch64-linux = {
       url = "https://downloads.plex.tv/plex-media-server-new/${version}/debian/plexmediaserver_${version}_arm64.deb";
-      hash = "sha256-ivNrF/iG40QUCotH5OLvZT8xx4bS6qc4dEL1tgYgBxc=";
+      hash = "sha256-XKA2ZOkXohs2pQ0HN2YqMVPQrTit/CSMWh3cxRMN2HA=";
     };
   };
 
