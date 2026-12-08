@@ -19,7 +19,7 @@ status="/tmp/nix-packages-update-status.md"
   echo "|---------|--------|-------|--------|---------------|"
 } > "$status"
 
-packages=(brave-origin opencode proton-drive-cli plex)
+packages=(davish brave-origin opencode proton-drive-cli plex)
 failures=0
 
 for pkg in "${packages[@]}"; do
