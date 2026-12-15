@@ -61,7 +61,7 @@
   addDriverRunpath,
   enableVulkan ? vulkanSupport,
 }: let
-  version = "1.103.15";
+  version = "1.103.38";
 
   deps =
     [
@@ -157,7 +157,7 @@ in
 
     src = fetchurl {
       url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-origin-nightly-${version}-linux-amd64.zip";
-      hash = "sha256-nmoFaflx/7UPLBUPclL1cDiPOUbzARukoumlSbQcbIw=";
+      hash = "sha256-V9HRL6kEFk4V1MFSvayvhYlFQr1S8hiJZxbgZ+mldGA=";
     };
 
     dontConfigure = true;

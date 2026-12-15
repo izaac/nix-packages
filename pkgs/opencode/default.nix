@@ -9,26 +9,26 @@
   writableTmpDirAsHomeHook,
   darwin,
 }: let
-  version = "2.4.5";
+  version = "2.5.1";
 
   # update.sh rewrites these blocks in place; keep the url + hash shape it
   # greps for. Asset names come from OpenCode's update manifest.
   sources = {
     "x86_64-linux" = {
       url = "https://opencode.ai/files/bin/${version}/opencode-linux-x64.tar.gz";
-      hash = "sha256-UaQ55VItTdBcKsjpfPPP3e/9w9QRb2RKy5AXQdlA/f8=";
+      hash = "sha256-RPufs95hHJjqQqH1tfwBaVIET2mvr9OSuG+Ge2QpHe8=";
     };
     "aarch64-linux" = {
       url = "https://opencode.ai/files/bin/${version}/opencode-linux-arm64.tar.gz";
-      hash = "sha256-2XKLAJA2JJcoccnBnVxmoYUfhJnVMsk2Zqz1pGVFSl4=";
+      hash = "sha256-avwblTEnOBUYCCYi4ziuxT1PEfSEDZnDEj47iEXyM3I=";
     };
     "x86_64-darwin" = {
       url = "https://opencode.ai/files/bin/${version}/opencode-darwin-x64.zip";
-      hash = "sha256-It1n/H0CrK4enQoyQfw5ISqtQzV7/ul70jRPjaK/HIY=";
+      hash = "sha256-78DwhckYMMHeJskCKx4PTmIGlaZvD/TcYHCvoCNtFKI=";
     };
     "aarch64-darwin" = {
       url = "https://opencode.ai/files/bin/${version}/opencode-darwin-arm64.zip";
-      hash = "sha256-lwd+53L17F9qWrnINlsQIsP+gzaPSuyD0461RN+zQA4=";
+      hash = "sha256-8kuxfHF2qQZIJ7UJjZU1g67U34mwFDKumav+PmBo5co=";
     };
   };
 in
