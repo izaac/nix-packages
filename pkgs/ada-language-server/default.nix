@@ -4,8 +4,7 @@
   fetchurl,
   autoPatchelfHook,
   gmp,
-}:
-let
+}: let
   pname = "ada-language-server";
   version = "2027.0.202610121";
 
