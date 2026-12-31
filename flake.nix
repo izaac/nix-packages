@@ -51,6 +51,7 @@
     in
       linuxOnly
       // {
+        ada-language-server = pkgs.callPackage ./pkgs/ada-language-server {};
         proton-drive-cli = pkgs.callPackage ./pkgs/proton-drive-cli {};
         opencode = pkgs.callPackage ./pkgs/opencode {};
         pd = pkgs.callPackage ./pkgs/pd {};
@@ -78,6 +79,7 @@
     in
       linuxOnly
       // {
+        izaac-ada-language-server = final.callPackage ./pkgs/ada-language-server {};
         izaac-proton-drive-cli = final.callPackage ./pkgs/proton-drive-cli {};
         izaac-opencode = final.callPackage ./pkgs/opencode {};
         izaac-pd = final.callPackage ./pkgs/pd {};

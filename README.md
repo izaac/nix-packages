@@ -11,6 +11,7 @@ Personal Nix package collection.
 | `plex`             | linux (x64 + arm64)           | `update.sh` |
 | `sparrow`          | linux (x64 + arm64)           | planned     |
 | `opencode`         | linux, darwin (x64 + arm64)   | `update.sh` |
+| `ada-language-server` | linux, darwin (x64 + arm64) | manual  |
 | `brave-origin`     | linux                         | nix-update  |
 | `vcrunch`          | linux                         | manual      |
 | `zelda-oot`        | linux                         | manual      |
