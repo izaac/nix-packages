@@ -23,11 +23,13 @@ reviews:
         unnecessary patches, network access during builds, unpinned
         dependencies, privilege escalation or brittle update scripts. Keep
         package names and outputs stable.
-    - path: "*.sh"
+    - path: "**/*.sh"
       instructions: |
-        Shell scripts use set -eu, quoted expansions, trap cleanup, pinned
-        versions and checksum verification for downloads; no curl piped to
-        shell or unsafe eval.
+        Shell scripts use set -eu where appropriate, quoted expansions, trap
+        cleanup, pinned versions and checksum verification for downloads; no
+        curl piped to shell or unsafe eval. Scripts that intentionally omit
+        errexit (for example update-packages.sh) must document why and handle
+        failures explicitly.
     - path: "**/*.nix"
       instructions: |
         Flake and treefmt configuration: keep inputs pinned in flake.lock,
