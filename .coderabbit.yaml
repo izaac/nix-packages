@@ -1,0 +1,52 @@
+language: en-US
+early_access: false
+enable_free_tier: true
+
+reviews:
+  profile: chill
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!**/result"
+    - "!**/result-*"
+    - "!**/.direnv/**"
+  path_instructions:
+    - path: "pkgs/**"
+      instructions: |
+        Nix package derivations: verify pinned versions and accurate source
+        hashes, platforms, meta attributes, licenses and build inputs. Flag
+        unnecessary patches, network access during builds, unpinned
+        dependencies, privilege escalation or brittle update scripts. Keep
+        package names and outputs stable.
+    - path: "**/*.sh"
+      instructions: |
+        Shell scripts use set -eu where appropriate, quoted expansions, trap
+        cleanup, pinned versions and checksum verification for downloads; no
+        curl piped to shell or unsafe eval. Scripts that intentionally omit
+        errexit (for example update-packages.sh) must document why and handle
+        failures explicitly.
+    - path: "**/*.nix"
+      instructions: |
+        Flake and treefmt configuration: keep inputs pinned in flake.lock,
+        avoid impure evaluation, keep formatting/lint gates intact.
+    - path: ".github/**"
+      instructions: |
+        Require full-SHA action pins, least-privilege permissions, no secrets
+        on pull_request and pinned tool versions.
+    - path: "**/*.md"
+      instructions: |
+        Keep package tables and docs accurate and free of em dashes or
+        emojis.
+
+chat:
+  auto_reply: true
+  art: false
+
+knowledge_base:
+  code_guidelines:
+    enabled: true
